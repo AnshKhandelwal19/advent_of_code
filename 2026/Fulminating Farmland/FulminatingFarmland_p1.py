@@ -1,5 +1,3 @@
-
-
 with open("2026/Fulminating Farmland/input", "r", encoding="utf-8") as file:
     input = file.read().strip('\n')
 # move char : index
