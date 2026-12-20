@@ -18,7 +18,7 @@ for barcode in input:
     # split the string with the current length, go through each one and any ? in our key can be filled with characters from other splits
     # if keys clash, this denom doesnt work, move up by 1
     # any '?' remaining can be filled with random values, so this is our min key length
-    while min_key_len < len(barcode):
+    while min_key_len <= len(barcode):
         curr_key = list(barcode[0:min_key_len])
         curr_ptr = 0
         for ch in barcode:
